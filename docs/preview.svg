@@ -1,0 +1,175 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef1f8"/>
+      <stop offset="1" stop-color="#e7ecfb"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1224"/>
+      <stop offset="1" stop-color="#131c34"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="crit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ef4444"/>
+      <stop offset="1" stop-color="#991b1b"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#1e293b" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="700" fill="url(#bg)"/>
+
+  <!-- Sidebar -->
+  <rect x="0" y="0" width="92" height="700" fill="url(#side)"/>
+  <rect x="23" y="26" width="46" height="46" rx="13" fill="url(#accent)"/>
+  <text x="46" y="57" fill="#fff" font-size="22" font-weight="800" text-anchor="middle">&#8478;</text>
+  <!-- nav items -->
+  <g text-anchor="middle" font-size="9" font-weight="600">
+    <rect x="18" y="98" width="56" height="46" rx="12" fill="#6366f1" fill-opacity="0.22"/>
+    <text x="46" y="120" font-size="17">&#128449;</text><text x="46" y="136" fill="#fff">Intake</text>
+    <text x="46" y="176" font-size="17">&#128193;</text><text x="46" y="192" fill="#94a3b8">Records</text>
+    <text x="46" y="230" font-size="17">&#128202;</text><text x="46" y="246" fill="#94a3b8">Analytics</text>
+    <text x="46" y="284" font-size="17">&#129514;</text><text x="46" y="300" fill="#94a3b8">CAPA</text>
+    <text x="46" y="338" font-size="17">&#128737;</text><text x="46" y="354" fill="#94a3b8">Comply</text>
+  </g>
+  <circle cx="46" cy="656" r="20" fill="#1e293b"/>
+  <text x="46" y="661" fill="#cbd5e1" font-size="12" font-weight="700" text-anchor="middle">QA</text>
+
+  <!-- Topbar -->
+  <rect x="92" y="0" width="1108" height="66" fill="#ffffff" fill-opacity="0.85"/>
+  <line x1="92" y1="66" x2="1200" y2="66" stroke="#e2e8f0"/>
+  <rect x="116" y="16" width="34" height="34" rx="10" fill="url(#accent)"/>
+  <rect x="128" y="28" width="10" height="10" rx="3" fill="#fff"/>
+  <text x="162" y="30" fill="#0f172a" font-size="15" font-weight="800">VigilRx <tspan fill="#94a3b8" font-weight="600">/ AI Intake</tspan></text>
+  <text x="162" y="48" fill="#64748b" font-size="11">AI Complaint Intelligence &#183; Pharmaceutical QMS</text>
+  <!-- tags -->
+  <g font-size="10" font-weight="700" fill="#4338ca">
+    <rect x="900" y="24" width="46" height="20" rx="6" fill="#eef2ff"/><text x="923" y="38" text-anchor="middle">GMP</text>
+    <rect x="952" y="24" width="118" height="20" rx="6" fill="#eef2ff"/><text x="1011" y="38" text-anchor="middle">PHARMACOVIGILANCE</text>
+  </g>
+  <rect x="1080" y="22" width="96" height="24" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <circle cx="1096" cy="34" r="4" fill="#22c55e"/>
+  <text x="1108" y="38" fill="#334155" font-size="10" font-weight="600">AI Active</text>
+
+  <!-- LEFT PANEL: complaint form -->
+  <g filter="url(#sh)">
+    <rect x="116" y="92" width="510" height="580" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+  <rect x="116" y="92" width="510" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="140" y="126" fill="#0f172a" font-size="14" font-weight="800">&#128203; Log Customer Complaint</text>
+  <text x="140" y="144" fill="#64748b" font-size="10">AI-populated &#183; review &amp; edit before saving</text>
+
+  <!-- AI understanding banner -->
+  <rect x="140" y="158" width="462" height="52" rx="10" fill="#eef2ff" stroke="#e0e7ff"/>
+  <rect x="140" y="158" width="4" height="52" fill="url(#accent)"/>
+  <text x="156" y="178" fill="#4338ca" font-size="9" font-weight="800">&#129504; AI UNDERSTANDING</text>
+  <text x="156" y="194" fill="#475569" font-size="10">Apollo Hospital reported black particulate matter in 40 sterile</text>
+  <text x="156" y="206" fill="#475569" font-size="10">Amoxicillin injection vials (batch AMX-2024-0847).</text>
+
+  <!-- section 1 -->
+  <text x="140" y="234" fill="#334155" font-size="10" font-weight="800">1  CUSTOMER DETAILS</text>
+  <g>
+    <rect x="140" y="244" width="222" height="42" rx="8" fill="#fcfdff" stroke="#e2e8f0"/>
+    <text x="150" y="260" fill="#94a3b8" font-size="8.5">Complaint Source</text>
+    <text x="150" y="278" fill="#1e293b" font-size="11" font-weight="600">Hospital</text>
+    <rect x="380" y="244" width="222" height="42" rx="8" fill="#fcfdff" stroke="#e2e8f0"/>
+    <text x="390" y="260" fill="#94a3b8" font-size="8.5">Customer Name</text>
+    <text x="390" y="278" fill="#1e293b" font-size="11" font-weight="600">Apollo Hospital</text>
+  </g>
+  <!-- section 2 -->
+  <text x="140" y="312" fill="#334155" font-size="10" font-weight="800">2  PRODUCT &amp; BATCH IDENTIFICATION</text>
+  <g>
+    <rect x="140" y="322" width="222" height="42" rx="8" fill="#fcfdff" stroke="#e2e8f0"/>
+    <text x="150" y="338" fill="#94a3b8" font-size="8.5">Product Name</text>
+    <text x="150" y="356" fill="#1e293b" font-size="11" font-weight="600">Amoxicillin Injection</text>
+    <rect x="380" y="322" width="222" height="42" rx="8" fill="#fcfdff" stroke="#e2e8f0"/>
+    <text x="390" y="338" fill="#94a3b8" font-size="8.5">Batch Number</text>
+    <text x="390" y="356" fill="#1e293b" font-size="11" font-weight="600">AMX-2024-0847</text>
+  </g>
+  <!-- section 3 -->
+  <text x="140" y="390" fill="#334155" font-size="10" font-weight="800">3  COMPLAINT DETAILS</text>
+  <rect x="140" y="400" width="462" height="56" rx="8" fill="#fcfdff" stroke="#e2e8f0"/>
+  <text x="150" y="416" fill="#94a3b8" font-size="8.5">Detailed Complaint Description</text>
+  <text x="150" y="432" fill="#475569" font-size="10">Visible black particulate matter observed inside 40 sterile</text>
+  <text x="150" y="446" fill="#475569" font-size="10">Amoxicillin 500 mg injection vials before administration.</text>
+
+  <!-- risk assessment card -->
+  <text x="140" y="480" fill="#64748b" font-size="10" font-weight="800">AI RISK ASSESSMENT</text>
+  <rect x="140" y="490" width="462" height="150" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <path d="M140 502 a12 12 0 0 1 12 -12 h438 a12 12 0 0 1 12 12 v46 h-462 z" fill="url(#crit)"/>
+  <text x="158" y="516" fill="#ffffff" fill-opacity="0.9" font-size="9" font-weight="700">AI RISK LEVEL</text>
+  <text x="158" y="538" fill="#ffffff" font-size="19" font-weight="800">Critical</text>
+  <!-- confidence ring -->
+  <circle cx="560" cy="525" r="24" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="6"/>
+  <circle cx="560" cy="525" r="24" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"
+          stroke-dasharray="139 151" transform="rotate(-90 560 525)"/>
+  <text x="560" y="523" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">92%</text>
+  <text x="560" y="535" fill="#fff" fill-opacity="0.85" font-size="6.5" text-anchor="middle">CONF.</text>
+  <!-- risk items -->
+  <rect x="158" y="562" width="3" height="24" fill="#c7d2fe"/>
+  <text x="170" y="572" fill="#4338ca" font-size="8.5" font-weight="800">POSSIBLE ROOT CAUSE</text>
+  <text x="170" y="585" fill="#475569" font-size="9.5">Container closure integrity failure during aseptic fill/finish.</text>
+  <rect x="158" y="600" width="3" height="30" fill="#c7d2fe"/>
+  <text x="170" y="610" fill="#4338ca" font-size="8.5" font-weight="800">SUGGESTED CAPA</text>
+  <text x="170" y="623" fill="#475569" font-size="9.5">Quarantine batch, inspect fill line, review environmental</text>
+  <text x="170" y="634" fill="#475569" font-size="9.5">monitoring and particulate inspection controls.</text>
+
+  <!-- RIGHT PANEL: AI assistant -->
+  <g filter="url(#sh)">
+    <rect x="642" y="92" width="534" height="580" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+  <rect x="642" y="92" width="534" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="666" y="126" fill="#0f172a" font-size="14" font-weight="800">&#129302; AI Complaint Intake Assistant</text>
+  <text x="666" y="144" fill="#64748b" font-size="10">Reasoning-based extraction &#183; never keyword matching</text>
+
+  <!-- messages -->
+  <rect x="666" y="164" width="30" height="30" rx="9" fill="url(#accent)"/>
+  <text x="681" y="184" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">AI</text>
+  <rect x="704" y="164" width="360" height="54" rx="13" fill="#ffffff" stroke="#f1f5f9"/>
+  <text x="720" y="184" fill="#334155" font-size="10">Hi — describe a complaint, paste an email, or upload a</text>
+  <text x="720" y="198" fill="#334155" font-size="10">document (PDF, DOCX, TXT). I'll extract &amp; assess the risk.</text>
+
+  <rect x="746" y="232" width="400" height="66" rx="13" fill="url(#accent)"/>
+  <text x="766" y="254" fill="#ffffff" font-size="10">Apollo Hospital received Amoxicillin 500mg vials, batch</text>
+  <text x="766" y="268" fill="#ffffff" font-size="10">AMX-2024-0847. Nursing staff found black particulate</text>
+  <text x="766" y="282" fill="#ffffff" font-size="10">matter inside 40 vials before administration.</text>
+  <rect x="1150" y="232" width="26" height="26" rx="8" fill="#e2e8f0"/>
+  <text x="1163" y="249" fill="#475569" font-size="9" font-weight="700" text-anchor="middle">You</text>
+
+  <rect x="666" y="312" width="30" height="30" rx="9" fill="url(#accent)"/>
+  <text x="681" y="332" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">AI</text>
+  <rect x="704" y="312" width="380" height="72" rx="13" fill="#ffffff" stroke="#f1f5f9"/>
+  <text x="720" y="332" fill="#334155" font-size="10">I've analysed the complaint and populated the form.</text>
+  <text x="720" y="350" fill="#334155" font-size="10" font-weight="700">Type: Foreign Particle</text>
+  <text x="720" y="368" fill="#334155" font-size="10" font-weight="700">Risk level: Critical &#183; 92% confidence</text>
+
+  <!-- upload -->
+  <rect x="666" y="470" width="486" height="52" rx="12" fill="#fcfdff" stroke="#cbd5e1" stroke-dasharray="5 4"/>
+  <text x="909" y="493" fill="#4338ca" font-size="11" font-weight="700" text-anchor="middle">&#128196;  Upload a document  or drag &amp; drop</text>
+  <text x="909" y="509" fill="#94a3b8" font-size="9" text-anchor="middle">PDF &#183; DOCX &#183; TXT &#183; EML — no OCR required</text>
+
+  <!-- tabs -->
+  <rect x="666" y="536" width="118" height="26" rx="13" fill="url(#accent)"/>
+  <text x="725" y="553" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">&#128221; Describe / Paste</text>
+  <rect x="792" y="536" width="112" height="26" rx="13" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="848" y="553" fill="#64748b" font-size="10" font-weight="700" text-anchor="middle">&#9998; Edit Complaint</text>
+  <rect x="912" y="536" width="80" height="26" rx="13" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="952" y="553" fill="#64748b" font-size="10" font-weight="700" text-anchor="middle">&#128172; Ask AI</text>
+
+  <!-- input -->
+  <rect x="666" y="574" width="430" height="48" rx="13" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="684" y="602" fill="#94a3b8" font-size="10.5">Describe the complaint, or paste an email / text…</text>
+  <rect x="1104" y="574" width="48" height="48" rx="13" fill="url(#accent)"/>
+  <text x="1128" y="603" fill="#fff" font-size="16" text-anchor="middle">&#10148;</text>
+
+  <!-- sample chips -->
+  <text x="666" y="644" fill="#94a3b8" font-size="8.5" font-weight="700">TRY A SAMPLE:</text>
+  <rect x="742" y="634" width="150" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="817" y="648" fill="#475569" font-size="9" text-anchor="middle">&#128137; Foreign particles</text>
+  <rect x="900" y="634" width="120" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="960" y="648" fill="#475569" font-size="9" text-anchor="middle">&#127991; Labeling error</text>
+</svg>

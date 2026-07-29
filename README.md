@@ -1,13 +1,46 @@
 # 🧬 VigilRx — AI-Powered Customer Complaint Management System
 
+<p>
+  <img alt="React" src="https://img.shields.io/badge/React-18-149ECA?logo=react&logoColor=white" />
+  <img alt="Redux Toolkit" src="https://img.shields.io/badge/Redux%20Toolkit-2.x-764ABC?logo=redux&logoColor=white" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-0.115-009688?logo=fastapi&logoColor=white" />
+  <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-workflow-1C3C3C" />
+  <img alt="Groq" src="https://img.shields.io/badge/LLM-Groq%20Llama%203.3-F55036" />
+  <img alt="Tests" src="https://img.shields.io/badge/tests-11%20passing-brightgreen" />
+</p>
+
+![VigilRx dashboard — AI-populated complaint form, risk assessment and AI intake assistant](docs/preview.svg)
+
 A production-ready, enterprise-grade Quality Management System (QMS) for the
 **pharmaceutical manufacturing industry**. Users describe or upload a complaint
 in natural language; an **LLM-driven LangGraph workflow** reasons over the input,
 auto-populates a structured complaint form, generates a comprehensive **AI risk
 assessment**, and supports **natural-language editing** and a **contextual AI
-chat** — all persisted to PostgreSQL.
+chat** — all persisted to a database.
 
 > Reasoning-based extraction only — **no keyword matching anywhere**.
+
+---
+
+## ⚡ Run in 3 commands
+
+> Prerequisites: **Python 3.11+**, **Node 18+**, and a free [Groq API key](https://console.groq.com/keys).
+> No database setup needed — VigilRx ships with a zero-config **SQLite** default.
+
+```bash
+# 1) Backend  (adds your Groq key, installs deps, starts the API on :8000)
+cd backend && python -m venv .venv && . .venv/Scripts/activate && pip install -r requirements.txt && cp .env.example .env   # then paste GROQ_API_KEY into .env
+uvicorn app.main:app --reload
+
+# 2) Frontend (new terminal — installs deps, starts Vite on :5173)
+cd frontend && npm install && npm run dev
+
+# 3) Open the app
+#    http://localhost:5173
+```
+
+> macOS/Linux: use `source .venv/bin/activate` and `cp` as shown.
+> Windows PowerShell: use `.venv\Scripts\Activate.ps1`.
 
 ---
 
